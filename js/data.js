@@ -117,7 +117,7 @@ window.KADY = {
         { en: "Arduino simulator with oscilloscope and logic analyzer", ar: "محاكي أردوينو مع أوسيلوسكوب ومحلل منطقي" }
       ],
       images: ["eagle-ide/5.png", "eagle-ide/7.png", "eagle-ide/1.png", "eagle-ide/3.png"],
-      page: "eagle-ide/index.html",            // ← صفحة فرعية كاملة (اختياري). احذف السطر لو مش عايزها
+      page: "https://progkady.github.io/EagleIDE/",            // ← صفحة فرعية كاملة (اختياري). احذف السطر لو مش عايزها
       links: [{ label: { en: "Download", ar: "تحميل" }, url: "https://github.com/ProgKady/EagleIDE/releases", icon: "download" }]
     },
     {
